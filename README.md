@@ -53,11 +53,7 @@ Analysis of BrightTV user profiles and viewing transactions to identify what dri
     - Reduce early drop-off through faster load times and better content discovery
 
 **6. Repository Structure**
-   1. Project_description - Case study brief and raw CSV data
-   2. Project_planning - Miro flowchart + Gantt Chart
-   3. Data_processing - SQL script + Excel analysis
-   4. Presentation - Final deck + dashboard link
-
-
-    
-
+   1.Project Description & Raw Data - Case study brief and raw data
+   2.Project Planning - Miro flowchart + Gantt chart
+   3.Data Processing - SQL script + Excel analysis
+   4.Project Presentation - Final deck + dashboards
